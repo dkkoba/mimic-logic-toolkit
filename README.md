@@ -4,7 +4,7 @@ A browser-based screenshot analyzer and puzzle solver for **Mimic Logic** puzzle
 
 The toolkit can read a puzzle screenshot, convert the detected information into an editable board, solve the puzzle across supported modes, and provide a step-by-step reasoning walkthrough.
 
-> **Try the tool:** []
+> **Try the tool:** dkkoba.github.io/mimic-logic-toolkit/
 
 ## Features
 
